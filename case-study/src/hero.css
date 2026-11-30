@@ -1,0 +1,455 @@
+/*
+ * Top section (2026-11-30), same pattern as the Replix case study: a centred title, the motion reel of the
+ * final screens, then the problem in a few lines for a reader who stops at the first screen.
+ */
+.hero.hero-reel {
+  padding-block: 56px 96px;
+}
+.hero-reel .hero-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 880px;
+  margin-inline: auto;
+  text-align: center;
+}
+.hero-reel .hero-copy .label {
+  margin-bottom: 18px;
+}
+.hero-reel h1 {
+  font-size: clamp(40px, 5.6vw, 72px);
+  text-wrap: balance;
+}
+.hero-reel .lede {
+  max-width: 600px;
+  margin-top: 20px;
+  font-size: 19px;
+}
+.hero-reel .actions {
+  justify-content: center;
+  margin-top: 30px;
+}
+
+/* The reel. Its background matches the page, so the feathered edges melt into it. The poster is the LCP
+   image; the video fades in over it once it is actually playing. */
+.reel {
+  position: relative;
+  margin-top: 32px;
+  aspect-ratio: 16 / 9;
+}
+.reel picture,
+.reel img,
+.reel video {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.reel picture,
+.reel video {
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent), linear-gradient(180deg, transparent, #000 6%, #000 94%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent), linear-gradient(180deg, transparent, #000 6%, #000 94%, transparent);
+  mask-composite: intersect;
+}
+.reel video {
+  opacity: 0;
+  transition: opacity 0.5s var(--ease);
+}
+.reel picture {
+  transition: opacity 0.5s var(--ease);
+}
+.reel.playing video {
+  opacity: 1;
+}
+.reel.playing picture {
+  opacity: 0;
+}
+/* Pause / play: more than 5 seconds of motion needs a way to stop it */
+.clip-toggle {
+  position: absolute;
+  right: 3%;
+  bottom: 5%;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--frame-line-hover);
+  background: rgba(14, 15, 18, 0.72);
+  color: var(--ink);
+  cursor: pointer;
+  opacity: 0.7;
+  transition: opacity 0.2s var(--ease), border-color 0.2s var(--ease);
+}
+.clip-toggle svg {
+  width: 16px;
+  height: 16px;
+}
+.reel:hover .clip-toggle,
+.clip-toggle:focus-visible {
+  opacity: 1;
+}
+.clip-toggle:hover {
+  border-color: var(--accent);
+}
+.clip-toggle:focus-visible {
+  border-radius: 50%;
+}
+
+/* Summary: the problem in a few lines, under the reel */
+.summary {
+  max-width: 880px;
+  margin: 40px auto 0;
+  padding-top: 28px;
+  border-top: 1px solid var(--rule);
+}
+.summary-label {
+  color: var(--accent);
+  font: 500 13px/1.4 var(--mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.summary-problem {
+  margin-top: 12px;
+  color: var(--ink);
+  font-size: 24px;
+  line-height: 1.45;
+  letter-spacing: -0.2px;
+  text-wrap: pretty;
+}
+.summary-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 32px;
+  margin-top: 24px;
+  color: var(--ink-2);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.summary-meta p:last-child {
+  color: var(--ink);
+}
+
+@media (max-width: 900px) {
+  .hero.hero-reel {
+    padding-block: 40px 72px;
+  }
+}
+@media (max-width: 560px) {
+  .hero.hero-reel {
+    padding-block: 28px 56px;
+  }
+  .hero-reel .lede {
+    margin-top: 14px;
+    font-size: 17px;
+  }
+  .hero-reel .actions .btn {
+    flex: 1 1 auto;
+  }
+  .reel {
+    margin-top: 24px;
+  }
+  .summary {
+    margin-top: 28px;
+  }
+  .summary-problem {
+    font-size: 19px;
+  }
+  .summary-meta {
+    flex-direction: column;
+  }
+}
+
+/* A touch smaller (Adnan, 2026-11-30): the lede and the two buttons */
+.hero-reel .lede {
+  max-width: 540px;
+  font-size: 17px;
+  line-height: 1.55;
+}
+.hero-reel .actions .btn {
+  min-height: 46px;
+  padding: 0 22px;
+  font-size: 15px;
+}
+.hero-reel .actions {
+  margin-top: 26px;
+}
+@media (max-width: 560px) {
+  .hero-reel .lede {
+    font-size: 16px;
+  }
+}
+
+/* Under the reel: only the role and the prototype link now (the problem section follows right after) */
+.summary {
+  margin-top: 32px;
+  padding-top: 20px;
+}
+.summary-meta {
+  margin-top: 0;
+}
+
+/* ---------- Problem statement (2026-11-30): the moment it happens, then what each problem costs ---------- */
+.moment {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 56px minmax(0, 1fr) 56px minmax(0, 1fr);
+  align-items: stretch;
+  max-width: 1040px;
+  margin-inline: auto;
+}
+.moment > li:not(.moment-arrow) {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 22px;
+  border: 1px solid var(--frame-line);
+  border-radius: 22px;
+  background: var(--frame-fill);
+}
+.moment .tile-ic {
+  margin-bottom: 10px;
+}
+.moment b {
+  color: var(--ink);
+  font: 600 var(--t-item) / 1.3 var(--sans);
+}
+.moment span:not(.tile-ic) {
+  font-size: var(--t-body);
+  line-height: 1.5;
+}
+.moment > li.is-key {
+  border-color: var(--accent-line);
+  background: radial-gradient(220px 120px at 50% 0%, rgba(217, 119, 87, 0.14), transparent 70%), var(--frame-fill);
+}
+.moment-arrow {
+  display: grid;
+  place-items: center;
+}
+.moment-arrow svg {
+  width: 40px;
+  height: 24px;
+  fill: none;
+  stroke: var(--accent-line);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+@media (max-width: 760px) {
+  .moment {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .moment-arrow svg {
+    transform: rotate(90deg);
+    height: 36px;
+  }
+}
+
+/* Each problem card: what happens, then what it costs */
+.problems .pcard {
+  gap: 0;
+}
+.pcard p:not(.pcost) {
+  margin-bottom: 14px;
+}
+/* cost lines line up across the four cards: every description takes two lines on wide screens */
+@media (min-width: 1024px) {
+  .problems .pcard p:not(.pcost) {
+    min-height: 3.1em;
+  }
+}
+.pcost {
+  padding-top: 12px;
+  border-top: 1px solid var(--divider);
+  color: var(--ink) !important;
+  font-size: var(--t-small) !important;
+  line-height: 1.5;
+}
+.pcost b {
+  margin-right: 6px;
+  color: var(--accent);
+  font: 500 12px/1 var(--mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Research opens with the evidence; its caption names the check, like "How it connects" on the diagram */
+.evidence-board .board-cap {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* ---------- Reasons on visuals: plain captions, no chip (Adnan, 2026-11-30) ---------- */
+.vwhy {
+  color: var(--ink-2);
+  font-size: 15px;
+}
+
+/* ---------- Concept sketches on one sketch board ---------- */
+/* One dotted canvas holds all six sketches; each sketch is a single paper card, slightly turned,
+   instead of a frame inside a frame. */
+.sketchboard {
+  padding: 36px 32px 32px;
+  border: 1px solid var(--frame-line);
+  border-radius: 28px;
+  background:
+    radial-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1.3px) 0 0 / 20px 20px,
+    rgba(255, 255, 255, 0.012);
+}
+.sketchboard > .caption:first-child {
+  margin-bottom: 28px;
+}
+.sketchboard .sketches {
+  gap: 36px 28px;
+}
+.sketchboard .sketch {
+  gap: 10px;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  transform: rotate(var(--tilt, 0deg));
+  transition: transform 0.3s var(--ease);
+}
+.sketchboard .sketch:nth-child(3n + 1) { --tilt: -1.2deg; }
+.sketchboard .sketch:nth-child(3n + 2) { --tilt: 0.8deg; }
+.sketchboard .sketch:nth-child(3n) { --tilt: -0.5deg; }
+@media (hover: hover) {
+  .sketchboard .sketch:hover {
+    transform: rotate(0deg) translateY(-3px);
+    background: none;
+    box-shadow: none;
+  }
+}
+.sketchboard .sk-title {
+  padding-left: 4px;
+}
+.sketchboard .sk-screen {
+  background: #16171b;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08), 0 18px 36px -18px rgba(0, 0, 0, 0.7);
+}
+.sketchboard .vwhy {
+  margin-top: 32px;
+}
+@media (max-width: 1023px) {
+  .sketchboard {
+    padding: 24px 0 20px;
+  }
+  .sketchboard > .caption:first-child,
+  .sketchboard .vwhy {
+    padding-inline: 20px;
+  }
+  .sketchboard .sketches {
+    margin-inline: 0;
+    padding-inline: 20px;
+  }
+}
+
+/* ---------- Wireframe carousel with previous / next ---------- */
+.carousel {
+  position: relative;
+}
+.carousel .car-track {
+  justify-content: flex-start;
+  gap: 24px;
+  margin: 0;
+  padding: 8px 48px 16px;
+  scroll-padding-inline: 48px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+}
+.carousel .car-track::-webkit-scrollbar {
+  display: none;
+}
+.carousel .car-track > li {
+  scroll-snap-align: start;
+}
+.car-btn {
+  position: absolute;
+  top: calc(50% - 40px);
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid var(--frame-line-hover);
+  background: rgba(14, 15, 18, 0.85);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  color: var(--ink);
+  cursor: pointer;
+  transition: border-color 0.2s var(--ease), opacity 0.2s var(--ease);
+}
+.car-btn svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.car-btn:hover {
+  border-color: var(--accent);
+}
+.car-btn:focus-visible {
+  border-radius: 50%;
+}
+.car-btn[disabled] {
+  opacity: 0.25;
+  cursor: default;
+}
+.car-prev {
+  left: -24px;
+}
+.car-next {
+  right: -24px;
+}
+@media (max-width: 1100px) {
+  .car-prev { left: 4px; }
+  .car-next { right: 4px; }
+}
+@media (max-width: 640px) {
+  .carousel .car-track {
+    margin-inline: calc(-1 * var(--pad));
+    padding-inline: var(--pad);
+    scroll-padding-inline: var(--pad);
+  }
+  .car-btn {
+    width: 44px;
+    height: 44px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .carousel .car-track {
+    scroll-behavior: auto;
+  }
+}
+/* Phones: the arrows sit in a row under the carousel instead of over the screens */
+@media (max-width: 640px) {
+  .carousel {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+  .carousel .car-track {
+    flex: 0 0 calc(100% + 2 * var(--pad));
+    order: 0;
+  }
+  .car-btn {
+    position: static;
+    order: 1;
+  }
+  .car-next {
+    order: 2;
+  }
+}

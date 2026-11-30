@@ -4,3 +4,8 @@ test-results
 .shots
 *.log
 *.tsbuildinfo
+
+# motion film: renders and test stills are rebuilt by motion/render.mjs
+motion/out/
+motion/frames-test/
+motion/probe/

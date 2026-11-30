@@ -11,6 +11,8 @@
 @import './cards.css';
 @import './point-visuals.css';
 @import './feature-map.css';
+@import './type.css';
+@import './hero.css';
 
 /* ---------- Fonts: self-hosted IBM Plex, latin files from @fontsource ---------- */
 @font-face {

@@ -67,108 +67,106 @@
           <svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="34" fill="none" stroke="currentColor" stroke-width="7" stroke-dasharray="180 33.6" transform="rotate(112 50 50)" stroke-linecap="round"/><circle cx="50" cy="50" r="21" fill="none" stroke="currentColor" stroke-width="7"/><circle cx="50" cy="50" r="9" fill="currentColor"/></svg>
           Nudge
         </a>
-        <p class="bar-progress" data-progress>01 · Idea</p>
+        <p class="bar-progress" data-progress>Case study</p>
         <a class="btn btn-primary btn-small" href="./app/" target="_blank" rel="noopener">Open the prototype<span class="sr"> (opens in a new tab)</span></a>
       </div>
     </header>
 
     <main id="main">
-      <!-- 1 · Idea -->
-      <section class="hero" id="idea" data-name="01 · Idea" aria-labelledby="idea-title">
-        <div class="wrap hero-grid">
+      <!-- Idea: centred title, then the motion reel (same pattern as the Replix case study) -->
+      <section class="hero hero-reel" id="idea" data-name="Case study" aria-labelledby="idea-title">
+        <div class="wrap">
           <div class="hero-copy">
-            <p class="label">Case study · 2026</p>
+            <p class="label">Case study · Nudge · 2026</p>
             <h1 id="idea-title">Never miss what your coding agent needs.</h1>
-            <p class="lede">A phone app for people who run Claude Code, Codex and Cursor. When an agent stops to ask, Nudge explains it in plain words and lets you answer safely, from anywhere.</p>
-            <ul class="chips">
-              <li>Product Designer · solo</li>
-              <li>Concept + live prototype</li>
-              <li>iOS &amp; Android</li>
-              <li>2026</li>
-            </ul>
+            <p class="lede">I designed a phone app for people who run Claude Code, Codex and Cursor. When an agent stops to ask, Nudge explains it in plain words and lets you answer safely.</p>
             <div class="actions">
               <a class="btn btn-primary" href="./app/" target="_blank" rel="noopener">Open the prototype<span class="sr"> (opens in a new tab)</span></a>
-              <a class="btn btn-secondary" href="#key-screens">Read the story <span aria-hidden="true">↓</span></a>
+              <a class="btn btn-secondary" href="#problem">Read the story <span aria-hidden="true">↓</span></a>
             </div>
           </div>
-          <div class="hero-visual">
-            <div class="phone phone-back">
-              <img data-shot="final-chat-approval" data-sizes="(max-width: 480px) 180px, 300px" loading="eager" alt="A Claude Code chat for my-app: the agent explains its work, then asks to run rm -rf dist to delete the old build folder, marked low risk, with Deny and Approve.">
-            </div>
-            <div class="phone phone-front">
-              <img data-shot="final-home" data-sizes="(max-width: 480px) 190px, 320px" loading="eager" fetchpriority="high" alt="Nudge Home: Windows PC awake; 4 waiting, 1 working, 2 completed; under Needs you, Approve all for 3 low-risk requests and a Claude Code card asking to delete the old build folder.">
-            </div>
+        </div>
+        <div class="wrap">
+          <figure class="reel" data-reel>
+            <picture><source type="image/avif" srcset="/reel/nudge-reel-poster-800.avif 800w, /reel/nudge-reel-poster-1600.avif 1600w" sizes="(max-width: 1312px) calc(100vw - 2 * var(--pad)), 1248px"><source type="image/webp" srcset="/reel/nudge-reel-poster-800.webp 800w, /reel/nudge-reel-poster-1600.webp 1600w" sizes="(max-width: 1312px) calc(100vw - 2 * var(--pad)), 1248px"><img src="/reel/nudge-reel-poster-800.webp" alt="" width="1920" height="1080" fetchpriority="high" decoding="async"></picture>
+            <video muted loop playsinline preload="none" width="1920" height="1080" aria-label="A 31-second film of the final Nudge screens: Home, an approval in plain words, hold to approve for high risk, chat and tasks, and starting a new task."><source src="/reel/nudge-reel-960.webm" type="video/webm" media="(max-width: 700px)"><source src="/reel/nudge-reel-960.mp4" type="video/mp4" media="(max-width: 700px)"><source src="/reel/nudge-reel.webm" type="video/webm"><source src="/reel/nudge-reel.mp4" type="video/mp4"></video>
+          </figure>
+          <div class="summary">
+            <div class="summary-meta"><p>Product Designer · solo · concept and live prototype · iOS and Android</p><p>Live prototype at adnnankhan.github.io/Nudge/app</p></div>
           </div>
         </div>
       </section>
 
-      <!-- 2 · Key screens -->
-      <section class="section" id="key-screens" data-name="02 · Key screens" aria-labelledby="key-screens-title">
+      <!-- 1 · Problem statement -->
+      <section class="section" id="problem" data-name="01 · Problem statement" aria-labelledby="problem-title">
         <div class="wrap">
           <div class="section-body">
-            <h2 class="label sec-label" id="key-screens-title"><span class="sec-num">02</span><span class="sec-name">Key screens</span></h2>
-            <ul class="shots stagger" data-visual tabindex="0" aria-label="Key screens, scroll sideways for more">
-              <li class="shot">
-                <figure>
-                  <div class="phone phone-sm"><img data-shot="final-home" data-sizes="(max-width: 1023px) 220px, 18vw" alt="Home: Needs you comes first, with Approve all for 3 low-risk requests and a Claude Code card to delete the old build folder."></div>
-                  <figcaption><strong>Home</strong>What needs you comes first.</figcaption>
-                </figure>
-              </li>
-              <li class="shot">
-                <figure>
-                  <div class="phone phone-sm"><img data-shot="final-approval-detail" data-sizes="(max-width: 1023px) 220px, 18vw" alt="Approval, 1 of 3: Low risk, Delete the old build folder, the command rm -rf dist, what this does in plain words, what the agent did before, and Deny and Approve."></div>
-                  <figcaption><strong>Approval</strong>Plain words and a risk level.</figcaption>
-                </figure>
-              </li>
-              <li class="shot">
-                <figure>
-                  <div class="phone phone-sm"><img data-shot="final-highrisk" data-sizes="(max-width: 1023px) 220px, 18vw" alt="A high-risk request in the chat: Force-push to main, git push --force origin main, with Deny and Hold to approve, and a warning that other people’s recent changes could be lost."></div>
-                  <figcaption><strong>Hold to approve</strong>High risk is never one tap.</figcaption>
-                </figure>
-              </li>
-              <li class="shot">
-                <figure>
-                  <div class="phone phone-sm"><img data-shot="final-chat-approval" data-sizes="(max-width: 1023px) 220px, 18vw" alt="A Claude Code chat: your message on the right, the agent’s replies as plain text, tool activity as one line, and an approval card inside the chat."></div>
-                  <figcaption><strong>Chat</strong>Works like Claude and ChatGPT.</figcaption>
-                </figure>
-              </li>
-              <li class="shot">
-                <figure>
-                  <div class="phone phone-sm"><img data-shot="final-tasks" data-sizes="(max-width: 1023px) 220px, 18vw" alt="Tasks: every task from Claude Code, Codex and Cursor in one list, filtered by agent and grouped into Needs you, Running and Done today."></div>
-                  <figcaption><strong>Tasks</strong>Every agent in one list.</figcaption>
-                </figure>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <!-- 3 · Problem statement -->
-      <section class="section" id="problem" data-name="03 · Problem statement" aria-labelledby="problem-title">
-        <div class="wrap">
-          <div class="section-body">
-            <h2 class="label sec-label" id="problem-title"><span class="sec-num">03</span><span class="sec-name">Problem statement</span></h2>
-            <ol class="problems stagger" data-visual>
-              <li class="pcard"><span class="tile-ic"><svg class="ic"><use href="#i-hourglass"/></svg></span><span class="num">01</span><h3>Work stops</h3><p>The agent waits until the person comes back.</p></li>
-              <li class="pcard"><span class="tile-ic"><svg class="ic"><use href="#i-moon"/></svg></span><span class="num">02</span><h3>The session can drop</h3><p>On Windows laptops, sleep drops the connection.</p></li>
-              <li class="pcard"><span class="tile-ic"><svg class="ic"><use href="#i-zap"/></svg></span><span class="num">03</span><h3>Rushed decisions</h3><p>People approve without reading; work is redone.</p></li>
-              <li class="pcard"><span class="tile-ic"><svg class="ic"><use href="#i-layers"/></svg></span><span class="num">04</span><h3>Juggling agents</h3><p>No single place shows which one is waiting.</p></li>
+            <h2 class="label sec-label" id="problem-title"><span class="sec-num">01</span><span class="sec-name">Problem statement</span></h2>
+            <ol class="moment stagger" data-visual aria-label="When it happens">
+              <li><span class="tile-ic"><svg class="ic" aria-hidden="true"><use href="#i-terminal"/></svg></span><b>Start a task</b><span>Developers and non-coders hand work to an agent.</span></li>
+              <li class="moment-arrow" aria-hidden="true"><svg viewBox="0 0 48 24"><path d="M4 12h36"/><path d="M35 7l5 5-5 5"/></svg></li>
+              <li><span class="tile-ic"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg></span><b>Step away</b><span>A break, a meeting, an overnight run.</span></li>
+              <li class="moment-arrow" aria-hidden="true"><svg viewBox="0 0 48 24"><path d="M4 12h36"/><path d="M35 7l5 5-5 5"/></svg></li>
+              <li class="is-key"><span class="tile-ic"><svg class="ic" aria-hidden="true"><use href="#i-medium"/></svg></span><b>It stops to ask</b><span>Permission or a question, and nobody sees it.</span></li>
             </ol>
             <div class="lead reveal">
               <p class="headline">The agent doesn’t fail. It waits.</p>
-              <p class="why">And nobody’s there to answer. People who run AI coding agents, from professional developers to non-coders, step away while the agent works: a short break, a class or meeting, an overnight run. While they’re away, the agent stops to ask for permission or a question, and they don’t see it.</p>
+              <p class="why">And nobody’s there to answer, which costs four things.</p>
             </div>
+            <ol class="problems stagger">
+              <li class="pcard"><span class="tile-ic"><svg class="ic" aria-hidden="true"><use href="#i-hourglass"/></svg></span><span class="num">01</span><h3>Work stops</h3><p>The agent waits until you’re back.</p><p class="pcost"><b>Cost</b> Long stalls on a single prompt.</p></li>
+              <li class="pcard"><span class="tile-ic"><svg class="ic" aria-hidden="true"><use href="#i-moon"/></svg></span><span class="num">02</span><h3>The session drops</h3><p>On Windows laptops, sleep cuts the connection.</p><p class="pcost"><b>Cost</b> The agent can’t reach anyone.</p></li>
+              <li class="pcard"><span class="tile-ic"><svg class="ic" aria-hidden="true"><use href="#i-zap"/></svg></span><span class="num">03</span><h3>Rushed decisions</h3><p>A pile of prompts gets approved unread.</p><p class="pcost"><b>Cost</b> Work is redone, and time and usage are wasted.</p></li>
+              <li class="pcard"><span class="tile-ic"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg></span><span class="num">04</span><h3>Juggling agents</h3><p>Each agent’s app shows only itself.</p><p class="pcost"><b>Cost</b> Nobody knows which one is waiting.</p></li>
+            </ol>
             <p class="hmw reveal"><strong>How might we</strong> make sure people never miss what their coding agents need, and can answer correctly and safely from wherever they are?</p>
           </div>
         </div>
       </section>
 
-      <!-- 4 · Research -->
-      <section class="section" id="research" data-name="04 · Research" aria-labelledby="research-title">
+      <!-- 2 · Research -->
+      <section class="section" id="research" data-name="02 · Research" aria-labelledby="research-title">
         <div class="wrap">
           <div class="section-body">
-            <h2 class="label sec-label" id="research-title"><span class="sec-num">04</span><span class="sec-name">Research</span></h2>
+            <h2 class="label sec-label" id="research-title"><span class="sec-num">02</span><span class="sec-name">Research</span></h2>
 
+            <div class="board evidence-board reveal" data-visual>
+              <p class="caption board-cap">Is the problem real?</p>
+              <div class="prompt-bar">
+                <span class="caption">The brief I gave Claude</span>
+                <p class="prompt-text">Find, using facts only, whether this problem is real: what developers report when they leave agents running and step away.<i class="caret" aria-hidden="true"></i></p>
+                <ul class="rules">
+                  <li><b>Facts only</b><span>so I wouldn’t build on a hunch</span></li>
+                  <li><b>Separate columns</b><span>so my hypotheses couldn’t pass as evidence</span></li>
+                  <li><b>Only features the facts support</b><span>so every feature traces back to a real problem</span></li>
+                </ul>
+              </div>
+              <ol class="evidence stagger">
+                <li class="ev"><span class="tile-label">Fact</span><p class="ev-fact">Agents stall for long stretches on one permission</p><p class="ev-change"><svg class="ic"><use href="#i-arrow-right"/></svg>The core problem is real</p></li>
+                <li class="ev"><span class="tile-label">Fact</span><p class="ev-fact">Official phone apps already handle basic approvals</p><p class="ev-change"><svg class="ic"><use href="#i-arrow-right"/></svg>Nudge must solve what’s missing</p></li>
+                <li class="ev"><span class="tile-label">Fact</span><p class="ev-fact">Laptops sleeping drop the session</p><p class="ev-change"><svg class="ic"><use href="#i-arrow-right"/></svg>Keep-awake + a clear “offline” state</p></li>
+                <li class="ev"><span class="tile-label">Fact</span><p class="ev-fact">Approving on the move = approving quickly</p><p class="ev-change"><svg class="ic"><use href="#i-arrow-right"/></svg>Plain words + risk level</p></li>
+                <li class="ev"><span class="tile-label">Fact</span><p class="ev-fact">A phone approval once never reached the computer, with no error</p><p class="ev-change"><svg class="ic"><use href="#i-arrow-right"/></svg>Sent → Reached → Running</p></li>
+                <li class="ev"><span class="tile-label">Fact</span><p class="ev-fact">Each official app shows only its own agent</p><p class="ev-change"><svg class="ic"><use href="#i-arrow-right"/></svg>One place for every agent</p></li>
+              </ol>
+            </div>
+            <div class="lead reveal">
+              <p class="headline">Two checks before any design</p>
+              <p class="why">Is the problem real, and can it be built? A great design for an imaginary or impossible product is wasted work.</p>
+            </div>
+
+            <h3 class="sub reveal">What people told me</h3>
+            <!--quotes:research-->
+            <div class="stat reveal">
+              <p class="big-stat"><span class="tile-ic"><svg class="ic"><use href="#i-users"/></svg></span>14</p>
+              <div>
+                <p class="stat-title">People who use coding agents, heard before building</p>
+                <p>Some over chat, some on calls, some on Reddit, and a few were friends.</p>
+                <p>Posts show what’s loud, not always what’s common. They face this problem and said an app like this would help.</p>
+              </div>
+            </div>
+
+            <h3 class="sub reveal">Can it be built?</h3>
             <figure class="board arch reveal" data-visual aria-labelledby="arch-caption">
               <figcaption class="board-head"><span class="caption" id="arch-caption">How it connects</span><span class="pill pill-accent"><svg class="ic"><use href="#i-lock"/></svg>End-to-end encrypted</span></figcaption>
               <ol class="conn">
@@ -180,7 +178,7 @@
                 <li class="conn-link conn-both" aria-hidden="true"><i class="packet"></i><i class="packet packet-back"></i><svg viewBox="0 0 48 24"><path class="flowline" d="M8 12h32"/><path d="M35 7l5 5-5 5M13 7l-5 5 5 5"/></svg></li>
                 <li class="dnode"><span class="tile-ic"><svg class="ic"><use href="#i-phone"/></svg></span><b>Nudge</b><span>you decide</span><em>in your pocket</em></li>
               </ol>
-              <p class="board-note"><b>Why a relay.</b> A phone can’t reach a laptop directly on most networks, and the relay needs no setup.</p>
+              <p class="vwhy">A phone can’t reach a laptop directly on most networks, and a relay needs no setup.</p>
               <details class="steps">
                 <summary>One approval, step by step</summary>
                 <ol class="steplist">
@@ -194,12 +192,6 @@
                 </ol>
               </details>
             </figure>
-            <div class="lead reveal">
-              <p class="headline">Two checks before any design</p>
-              <p class="why">Can it be built, and is the problem real? A great design for an impossible or imaginary product is wasted work.</p>
-            </div>
-
-            <h3 class="sub reveal">Can it be built?</h3>
             <div class="spec stagger" data-visual>
               <section class="tile tile-wide" aria-labelledby="t-caps">
                 <span class="tile-label">Agents</span>
@@ -223,7 +215,6 @@
                   <span class="seal-step seal-lock"><svg class="ic"><use href="#i-lock"/></svg></span><span class="seal-line"></span>
                   <span class="seal-step"><svg class="ic"><use href="#i-phone"/></svg></span>
                 </div>
-                <p class="tile-foot">The relay carries locked messages it can’t read.</p>
               </section>
               <section class="tile" aria-labelledby="t-cost">
                 <span class="tile-label">Cost</span>
@@ -240,62 +231,16 @@
                   <li><span class="bar-name">Commands already run</span><span class="bar-track"><i class="bar-fill bar-none"></i></span><svg class="ic bar-no" role="img" aria-label="can’t be reversed"><use href="#i-x"/></svg></li>
                 </ul>
               </section>
-              <section class="tile" aria-labelledby="t-cons">
-                <span class="tile-label">Technical</span>
-                <h4 id="t-cons">Constraints mapped first</h4>
-                <p>Each one, with its solution, before drawing a screen: a design decision in disguise.</p>
-                <ul class="cons">
-                  <li><span><svg class="ic"><use href="#i-wifi-off"/></svg>Phone offline</span><b>“Not sent” · Retry</b></li>
-                  <li><span><svg class="ic"><use href="#i-moon"/></svg>Computer sleeps</span><b>Keep-awake · banner</b></li>
-                  <li><span><svg class="ic"><use href="#i-clock"/></svg>Request times out</span><b>Back to the computer</b></li>
-                </ul>
-              </section>
-            </div>
-
-            <h3 class="sub reveal">Is the problem real?</h3>
-            <div class="board evidence-board reveal" data-visual>
-              <div class="prompt-bar">
-                <span class="caption">The brief I gave Claude</span>
-                <p class="prompt-text">Find, using facts only, whether this problem is real: what developers report when they leave agents running and step away.<i class="caret" aria-hidden="true"></i></p>
-                <ul class="rules">
-                  <li><b>Facts only</b><span>so I wouldn’t build on a hunch</span></li>
-                  <li><b>Separate columns</b><span>so my hypotheses couldn’t pass as evidence</span></li>
-                  <li><b>Only features the facts support</b><span>so every feature traces back to a real problem</span></li>
-                </ul>
-              </div>
-              <ol class="evidence stagger">
-                <li class="ev"><span class="tile-label">Fact</span><p class="ev-fact">Agents stall for long stretches on one permission</p><p class="ev-assumed">I assumed: single-agent users are covered by official apps</p><p class="ev-change"><svg class="ic"><use href="#i-arrow-right"/></svg>The core problem is real</p></li>
-                <li class="ev"><span class="tile-label">Fact</span><p class="ev-fact">Official phone apps already handle basic approvals</p><p class="ev-assumed">&nbsp;</p><p class="ev-change"><svg class="ic"><use href="#i-arrow-right"/></svg>Nudge must solve what’s missing</p></li>
-                <li class="ev"><span class="tile-label">Fact</span><p class="ev-fact">Laptops sleeping drop the session</p><p class="ev-assumed">I assumed: maybe the biggest unsolved pain</p><p class="ev-change"><svg class="ic"><use href="#i-arrow-right"/></svg>Keep-awake + a clear “offline” state</p></li>
-                <li class="ev"><span class="tile-label">Fact</span><p class="ev-fact">Approving on the move = approving quickly</p><p class="ev-assumed">I assumed: nobody can judge a command in seconds</p><p class="ev-change"><svg class="ic"><use href="#i-arrow-right"/></svg>Plain words + risk level</p></li>
-                <li class="ev"><span class="tile-label">Fact</span><p class="ev-fact">A phone approval once never reached the computer, with no error</p><p class="ev-assumed">I assumed: one silent failure breaks trust</p><p class="ev-change"><svg class="ic"><use href="#i-arrow-right"/></svg>Sent → Reached → Running</p></li>
-                <li class="ev"><span class="tile-label">Fact</span><p class="ev-fact">Each official app shows only its own agent</p><p class="ev-assumed">I assumed: the pain sits with multi-agent users</p><p class="ev-change"><svg class="ic"><use href="#i-arrow-right"/></svg>One place for every agent</p></li>
-              </ol>
-            </div>
-            <div class="lead reveal">
-              <p class="headline headline-sm">Facts before features</p>
-              <p class="why">I didn’t want to design for a problem I’d only imagined, so I tested the idea against facts first.</p>
-            </div>
-
-            <h3 class="sub reveal">What people told me</h3>
-            <!--quotes:research-->
-            <div class="stat reveal">
-              <p class="big-stat"><span class="tile-ic"><svg class="ic"><use href="#i-users"/></svg></span>14</p>
-              <div>
-                <p class="stat-title">People who use coding agents, heard before building</p>
-                <p>Some over chat, some on calls, some on Reddit, and a few were friends.</p>
-                <p>The facts said the problem existed, but online posts show what’s loud, not always what’s common. They face this problem, and said an app like this would help them.</p>
-              </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- 5 · Concept thinking -->
-      <section class="section" id="concept" data-name="05 · Concept thinking" aria-labelledby="concept-title">
+      <!-- 3 · Concept thinking -->
+      <section class="section" id="concept" data-name="03 · Concept thinking" aria-labelledby="concept-title">
         <div class="wrap">
           <div class="section-body">
-            <h2 class="label sec-label" id="concept-title"><span class="sec-num">05</span><span class="sec-name">Concept thinking</span></h2>
+            <h2 class="label sec-label" id="concept-title"><span class="sec-num">03</span><span class="sec-name">Concept thinking</span></h2>
             <figure class="visual reveal" data-visual aria-labelledby="map-caption">
               <figcaption class="caption" id="map-caption">Feature map · a hub, a TV remote</figcaption>
               <div class="fhub stagger">
@@ -305,22 +250,22 @@
                 <section class="fg fg-ctrl"><div class="fg-h"><span class="tile-ic"><svg class="ic" aria-hidden="true"><use href="#i-sliders"/></svg></span><h3>Control</h3><em>4</em></div><ul class="fl"><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Stop → Continue / Redirect / Undo</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Model and intensity</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Voice</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Start a new task <span class="badge">questioned, then kept</span></span></li></ul></section>
               </div>
               <div class="fnot stagger">
-                <section class="fg fg-later"><div class="fg-h"><span class="tile-ic"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg></span><h3>Later</h3><em>2</em></div><ul class="fl"><li><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><span>Approval history</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><span>Trust rules</span></li></ul><p class="fg-why">Need real usage first.</p></section>
-                <section class="fg fg-cut"><div class="fg-h"><span class="tile-ic"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></span><h3>Cut</h3><em>2</em></div><ul class="fl"><li><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg><span><s>Commit and push buttons</s><small>Approvals already cover them</small></span></li><li><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg><span><s>Editing code on the phone</s><small>Clutters a quick tool</small></span></li></ul></section>
+                <section class="fg fg-later"><div class="fg-h"><span class="tile-ic"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg></span><h3>Later</h3><em>2</em></div><ul class="fl"><li><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><span>Approval history</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><span>Trust rules</span></li></ul></section>
+                <section class="fg fg-cut"><div class="fg-h"><span class="tile-ic"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></span><h3>Cut</h3><em>2</em></div><ul class="fl"><li><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg><span><s>Commit and push buttons</s></span></li><li><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg><span><s>Editing code on the phone</s></span></li></ul></section>
               </div>
+              <p class="vwhy">Every kept feature answers a fact from the research. The rest went to Later or Cut.</p>
             </figure>
             <div class="lead reveal">
               <p class="headline">A remote for all your agents</p>
-              <p class="why">Not just a way to say yes. One hub that shows what’s working, waiting and done, because people running agents need the whole picture, not one prompt at a time.</p>
+              <p class="why">One hub for what’s working, waiting and done, because people running agents need the whole picture, not one prompt at a time.</p>
             </div>
-            <ul class="band5 stagger">
-              <li><span class="vtag pr-tag"><svg class="ic" aria-hidden="true"><use href="#i-target"/></svg>Principle</span><strong>Built on the gaps</strong><span class="pr">Basic alerts and approvals already exist. The gaps were one place for every agent, plain-language risk, proof an answer arrived and a computer that stays awake.</span></li>
-              <li><span class="vtag pr-tag"><svg class="ic" aria-hidden="true"><use href="#i-link"/></svg>Principle</span><strong>Every feature answers a fact</strong><span class="pr">From pairing by QR to voice replies, each kept feature traces back to the research.</span></li>
+            <ul class="band5 band4 stagger">
+              <li><span class="vtag pr-tag"><svg class="ic" aria-hidden="true"><use href="#i-target"/></svg>Principle</span><strong>Built on the gaps</strong><span class="pr">Basic alerts and approvals already exist, so Nudge only builds what’s still missing.</span></li>
               <li><span class="vtag ok"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Kept</span><strong>New task: questioned, then kept</strong><span class="pr">A task often finishes while you’re away, and you want to start the next step without going back.</span></li>
               <li><span class="vtag rej"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Cut</span><strong>Editing code and commit buttons</strong><span class="pr">A phone is the wrong place to write code, and commits already arrive as approvals.</span></li>
               <li><span class="vtag rej"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>Later</span><strong>History and trust rules</strong><span class="pr">“Always allow this in this project” needs real usage before it can be designed well.</span></li>
             </ul>
-            <figure class="visual reveal" data-visual aria-labelledby="sketch-caption">
+            <figure class="visual sketchboard reveal" data-visual aria-labelledby="sketch-caption">
               <figcaption class="caption" id="sketch-caption">Concept sketches</figcaption>
               <ol class="sketches stagger" tabindex="0" aria-label="Concept sketches, scroll sideways for more">
                 <li class="sketch"><span class="sk-title">1 · Setup</span>
@@ -336,16 +281,17 @@
                 <li class="sketch"><span class="sk-title">6 · Session control</span>
                   <div class="sk-screen"><span class="sk-label">Codex · api</span><b>Editing login.js…</b><span class="sk-row"><i>Model: default</i><i>Intensity: medium</i></span><span class="sk-row"><i>Stop</i></span><span class="sk-label">After stop</span><span class="sk-row"><i>Continue</i><i>Redirect</i><i>Undo</i></span></div></li>
               </ol>
+              <p class="vwhy">One sketch per area of the map, so the hub idea was seen as screens before any wireframe.</p>
             </figure>
           </div>
         </div>
       </section>
 
-      <!-- 6 · User flow -->
-      <section class="section" id="user-flow" data-name="06 · User flow" aria-labelledby="user-flow-title">
+      <!-- 4 · User flow -->
+      <section class="section" id="user-flow" data-name="04 · User flow" aria-labelledby="user-flow-title">
         <div class="wrap">
           <div class="section-body">
-            <h2 class="label sec-label" id="user-flow-title"><span class="sec-num">06</span><span class="sec-name">User flow</span></h2>
+            <h2 class="label sec-label" id="user-flow-title"><span class="sec-num">04</span><span class="sec-name">User flow</span></h2>
             <figure class="visual reveal" data-visual aria-labelledby="uf-caption">
               <figcaption class="caption" id="uf-caption">Approvals · main path left, edge cases right</figcaption>
               <ul class="legend" aria-hidden="true"><li><i class="sw"></i>Main path</li><li><i class="sw sw-edge"></i>Edge case</li><li><i class="sw sw-alt"></i>Alternative path</li></ul>
@@ -362,6 +308,7 @@
                   <ul class="flow-branches"><li class="flow-edge"><b>Phone offline</b><span>Not sent, retry</span></li><li class="flow-edge"><b>Didn’t reach computer</b><span>Show failure, retry</span></li></ul></li>
                 <li class="flow-row"><div class="flow-node">Reached computer, running</div></li>
               </ol>
+              <p class="vwhy">Edge cases branch off every step, so no failure is left without a next step.</p>
             </figure>
             <div class="lead reveal">
               <p class="headline">Every path, including failures</p>
@@ -370,30 +317,30 @@
             <div class="spec-sheet stagger">
               <section class="ss-group" aria-labelledby="ss-0">
                 <div class="ss-head"><span class="tile-ic"><svg class="ic" aria-hidden="true"><use href="#i-qr"/></svg></span><h3 id="ss-0">Set up</h3></div>
-                <ul><li><strong><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Familiar sign-in</strong><span class="pr">Google or email and password, the two most familiar options.</span></li><li><strong><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A short explanation first</strong><span class="pr">The first step happens on the computer, so people need to know why before they install anything.</span></li><li><strong><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>You confirm each agent</strong><span class="pr">The helper finds agents automatically, and nothing connects without a yes.</span></li><li><strong><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Notifications, with a reason</strong><span class="pr">Asked for right after pairing, the moment the value is obvious.</span></li><li><strong><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Keep-awake from the start</strong><span class="pr">Offered as soon as Home opens, so the session doesn’t drop on the first use.</span></li></ul>
+                <ul><li><strong><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>You confirm each agent</strong><span class="pr">Agents are found automatically, but nothing connects without a yes.</span></li></ul>
               </section>
               <section class="ss-group" aria-labelledby="ss-1">
                 <div class="ss-head"><span class="tile-ic"><svg class="ic" aria-hidden="true"><use href="#i-fingerprint"/></svg></span><h3 id="ss-1">Answer</h3></div>
-                <ul><li><strong><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Face ID or fingerprint</strong><span class="pr">Approve from anywhere. Typing needs the app open, because a typed answer deserves a full screen.</span></li><li><strong><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>One queue per session</strong><span class="pr">Several requests are reviewed in order instead of hunting.</span></li></ul>
+                <ul><li><strong><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Face ID or fingerprint</strong><span class="pr">Approve from anywhere. Typing needs the app open, because a typed answer deserves a full screen.</span></li></ul>
               </section>
               <section class="ss-group" aria-labelledby="ss-2">
                 <div class="ss-head"><span class="tile-ic"><svg class="ic" aria-hidden="true"><use href="#i-sliders"/></svg></span><h3 id="ss-2">Control</h3></div>
-                <ul><li><strong><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Stop confirms only when files changed</strong><span class="pr">Asking every time teaches people to tap through confirmations.</span></li><li><strong><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Undo, one step at a time</strong><span class="pr">“Go back further” is there too, so bigger rollbacks are a deliberate choice.</span></li><li><strong><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Limits explained, not hidden</strong><span class="pr">Cursor’s Stop button is shown with an explanation, so people understand the limit instead of wondering where it went.</span></li><li><strong><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Take over from Stop</strong><span class="pr">Tapping Stop asks once, “This stops it in your terminal and continues from your phone”, instead of a Take over button.</span></li></ul>
+                <ul><li><strong><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Stop confirms only when files changed</strong><span class="pr">Asking every time teaches people to tap through confirmations.</span></li></ul>
               </section>
               <section class="ss-group" aria-labelledby="ss-3">
                 <div class="ss-head"><span class="tile-ic"><svg class="ic" aria-hidden="true"><use href="#i-high"/></svg></span><h3 id="ss-3">When it fails</h3></div>
-                <ul><li><strong><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Nothing fails silently</strong><span class="pr">Every failure gets one clear message and one next step, from a sleeping computer to a failed QR scan.</span></li></ul>
+                <ul><li><strong><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Nothing fails silently</strong><span class="pr">Every failure gets one clear message and one next step, so people always know what to do.</span></li></ul>
               </section>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- 7 · Flowcharts -->
-      <section class="section" id="flowcharts" data-name="07 · Flowcharts" aria-labelledby="flowcharts-title">
+      <!-- 5 · Flowcharts -->
+      <section class="section" id="flowcharts" data-name="05 · Flowcharts" aria-labelledby="flowcharts-title">
         <div class="wrap">
           <div class="section-body">
-            <h2 class="label sec-label" id="flowcharts-title"><span class="sec-num">07</span><span class="sec-name">Flowcharts</span></h2>
+            <h2 class="label sec-label" id="flowcharts-title"><span class="sec-num">05</span><span class="sec-name">Flowcharts</span></h2>
             <div class="visual reveal" data-visual>
               <ul class="legend" aria-hidden="true"><li><i class="sw"></i>Main path</li><li><i class="sw sw-edge"></i>Edge case</li><li><i class="sw sw-alt"></i>Alternative path</li></ul>
               <div class="tabs" role="tablist" aria-label="Flowcharts">
@@ -488,23 +435,40 @@
                   <li><div class="flow-node">Session done</div><span class="link" aria-hidden="true"><svg viewBox="0 0 48 24"><path d="M4 12h36"/><path d="M35 7l5 5-5 5"/></svg></span><div class="flow-node">Fades, gone after 24 h</div></li>
                 </ul>
               </div>
+              <p class="vwhy">Neutral main paths, one colour for edge cases, so the happy path reads first and failures stand out.</p>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- 8 · Wireframes -->
-      <section class="section" id="wireframes" data-name="08 · Wireframes" aria-labelledby="wireframes-title">
+      <!-- 6 · Wireframes -->
+      <section class="section" id="wireframes" data-name="06 · Wireframes" aria-labelledby="wireframes-title">
         <div class="wrap">
           <div class="section-body">
-            <h2 class="label sec-label" id="wireframes-title"><span class="sec-num">08</span><span class="sec-name">Wireframes</span></h2>
-            <ul class="gallery wf-row visual reveal" data-visual tabindex="0" aria-label="Wireframes, scroll sideways for more">
-              <li><figure><div class="phone phone-sm"><img data-shot="wf-approval" data-sizes="240px" alt="Wireframe of an approval, 1 of 3: what it did so far, it wants to run rm -rf dist, what this does, Low risk, and Deny and Approve."></div><figcaption><strong>Approval</strong></figcaption></figure></li>
-              <li class="wf-desk"><figure><div class="window"><div class="window-bar" aria-hidden="true"><i></i><i></i><i></i></div><img data-shot="wf-helper" data-sizes="440px" alt="Wireframe of the computer helper: Pair your phone, with a QR code and a 6-digit code to type if scanning fails."></div><figcaption><strong>Computer helper</strong></figcaption></figure></li>
-            </ul>
+            <h2 class="label sec-label" id="wireframes-title"><span class="sec-num">06</span><span class="sec-name">Wireframes</span></h2>
+            <div class="carousel visual reveal" data-carousel data-visual>
+              <button type="button" class="car-btn car-prev" aria-label="Previous wireframes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+              <ul class="gallery car-track" tabindex="0" aria-label="Wireframes, 14 of 53 screens">
+                <li><figure><div class="phone phone-sm"><img data-shot="wf-signin" data-sizes="220px" alt="Wireframe: sign in with Google or email and password."></div><figcaption><strong>Sign in</strong></figcaption></figure></li>
+                <li><figure><div class="phone phone-sm"><img data-shot="wf-setup" data-sizes="220px" alt="Wireframe: three setup steps, install the helper, connect agents, scan the code."></div><figcaption><strong>Set up the computer</strong></figcaption></figure></li>
+                <li class="wf-desk"><figure><div class="window"><div class="window-bar" aria-hidden="true"><i></i><i></i><i></i></div><img data-shot="wf-helper" data-sizes="440px" alt="Wireframe of the computer helper: Pair your phone, with a QR code and a 6-digit code to type if scanning fails."></div><figcaption><strong>Computer helper</strong></figcaption></figure></li>
+                <li><figure><div class="phone phone-sm"><img data-shot="wf-agents" data-sizes="220px" alt="Wireframe: agents on this computer, Claude Code and Codex connected, Cursor not connected."></div><figcaption><strong>Agents found</strong></figcaption></figure></li>
+                <li><figure><div class="phone phone-sm"><img data-shot="wf-lock" data-sizes="220px" alt="Wireframe: lock-screen approvals with Approve, Deny and Open."></div><figcaption><strong>Lock screen</strong></figcaption></figure></li>
+                <li><figure><div class="phone phone-sm"><img data-shot="wf-approval" data-sizes="240px" alt="Wireframe of an approval, 1 of 3: what it did so far, it wants to run rm -rf dist, what this does, Low risk, and Deny and Approve."></div><figcaption><strong>Approval</strong></figcaption></figure></li>
+                <li><figure><div class="phone phone-sm"><img data-shot="wf-highrisk" data-sizes="220px" alt="Wireframe: a high-risk force-push request with what it does and what could be lost."></div><figcaption><strong>High risk</strong></figcaption></figure></li>
+                <li><figure><div class="phone phone-sm"><img data-shot="wf-queue" data-sizes="220px" alt="Wireframe: three requests waiting from one session, reviewed one by one."></div><figcaption><strong>Queue</strong></figcaption></figure></li>
+                <li><figure><div class="phone phone-sm"><img data-shot="wf-question" data-sizes="220px" alt="Wireframe: a question with two options and a typed answer."></div><figcaption><strong>Question</strong></figcaption></figure></li>
+                <li><figure><div class="phone phone-sm"><img data-shot="wf-voice" data-sizes="220px" alt="Wireframe: a voice answer shown as text to check before sending."></div><figcaption><strong>Voice answer</strong></figcaption></figure></li>
+                <li><figure><div class="phone phone-sm"><img data-shot="wf-session" data-sizes="220px" alt="Wireframe: a working session with recent steps, model and intensity, and Stop."></div><figcaption><strong>Session</strong></figcaption></figure></li>
+                <li><figure><div class="phone phone-sm"><img data-shot="wf-stop" data-sizes="220px" alt="Wireframe: stop confirmation saying 5 files were already changed."></div><figcaption><strong>Stop</strong></figcaption></figure></li>
+                <li><figure><div class="phone phone-sm"><img data-shot="wf-cursor" data-sizes="220px" alt="Wireframe: Cursor can’t be stopped from the phone, with the reason."></div><figcaption><strong>Cursor limit</strong></figcaption></figure></li>
+                <li><figure><div class="phone phone-sm"><img data-shot="wf-newtask" data-sizes="220px" alt="Wireframe: the first New task form with computer, agent, folder, instruction and safety."></div><figcaption><strong>New task</strong></figcaption></figure></li>
+              </ul>
+              <button type="button" class="car-btn car-next" aria-label="Next wireframes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+            </div>
             <div class="lead reveal">
               <p class="headline">53 wireframes before any style</p>
-              <p class="why">Every screen in the flow at mid-fidelity, so structure and flow were settled before style could distract from them.</p>
+              <p class="why">Structure and flow were settled before style could distract from them.</p>
             </div>
             <div class="annot" data-visual>
               <div class="annot-phone reveal">
@@ -514,22 +478,20 @@
                 <span class="pin pin-3" aria-hidden="true">3</span>
               </div>
               <ol class="legend-list stagger">
-                <li class="on-screen"><span class="n" aria-hidden="true">1</span><div><strong>Floating bottom navigation</strong><span class="pr">Like iOS apps use today. Content stays visible, and it’s reachable with one thumb.</span></div></li>
+                <li class="on-screen"><span class="n" aria-hidden="true">1</span><div><strong>Floating bottom navigation</strong><span class="pr">Content stays visible, and it’s reachable with one thumb.</span></div></li>
                 <li class="on-screen"><span class="n" aria-hidden="true">2</span><div><strong>Four items, not three</strong><span class="pr">Three looked unfinished at the bottom of the screen.</span></div></li>
                 <li class="on-screen"><span class="n" aria-hidden="true">3</span><div><strong>Add a computer, in the dropdown</strong><span class="pr">That’s where people look for their computers.</span></div></li>
-                <li><span class="n" aria-hidden="true">4</span><div><strong>One more check</strong><span class="pr">For anything missing before moving on, because a missing screen costs minutes now and days after visual design.</span></div></li>
-                <li><span class="n" aria-hidden="true">5</span><div><strong>Feasibility, checked again</strong><span class="pr">Against an app built on the same idea, so the design wouldn’t promise anything impossible. It confirmed Undo restores files only, Cursor can’t be controlled, and how to handle sessions started in the terminal.</span></div></li>
               </ol>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- 9 · Moodboard -->
-      <section class="section" id="moodboard" data-name="09 · Moodboard" aria-labelledby="moodboard-title">
+      <!-- 7 · Moodboard -->
+      <section class="section" id="moodboard" data-name="07 · Moodboard" aria-labelledby="moodboard-title">
         <div class="wrap">
           <div class="section-body">
-            <h2 class="label sec-label" id="moodboard-title"><span class="sec-num">09</span><span class="sec-name">Moodboard</span></h2>
+            <h2 class="label sec-label" id="moodboard-title"><span class="sec-num">07</span><span class="sec-name">Moodboard</span></h2>
             <ul class="gallery mood-row visual reveal" data-visual tabindex="0" aria-label="Directions explored, scroll sideways for more">
               <li><figure><div class="phone phone-sm"><img data-shot="mood-liquid" data-sizes="240px" alt="Liquid glass direction: a lock-screen notification with glassy Approve and Deny buttons over a vivid purple and orange gradient."></div><figcaption><s>Liquid glass</s> <span class="tag">Rejected</span></figcaption></figure></li>
               <li><figure><div class="phone phone-sm"><img data-shot="mood-lime" data-sizes="240px" alt="Neon accent direction: a black Home with a bright lime Waiting tile."></div><figcaption><s>Neon accent</s> <span class="tag">Rejected</span></figcaption></figure></li>
@@ -550,11 +512,11 @@
         </div>
       </section>
 
-      <!-- 10 · Design system -->
-      <section class="section" id="design-system" data-name="10 · Design system" aria-labelledby="design-system-title">
+      <!-- 8 · Design system -->
+      <section class="section" id="design-system" data-name="08 · Design system" aria-labelledby="design-system-title">
         <div class="wrap">
           <div class="section-body">
-            <h2 class="label sec-label" id="design-system-title"><span class="sec-num">10</span><span class="sec-name">Design system</span></h2>
+            <h2 class="label sec-label" id="design-system-title"><span class="sec-num">08</span><span class="sec-name">Design system</span></h2>
             <div class="ds visual stagger" data-visual>
               <div class="ds-card">
                 <p class="caption">Type · IBM Plex</p>
@@ -599,28 +561,27 @@
               <p class="headline">One decision at a time</p>
               <p class="why">Each option checked against platform guidelines, so no visual choice could break usability later.</p>
             </div>
-            <ul class="points points-v points-4 stagger">
+            <ul class="points points-v points-3 stagger">
               <li><div class="mv mv-colour" aria-hidden="true"><div class="mv-sk"><i></i><i class="w70"></i><i class="w45"></i></div><div class="mv-dots"><b class="d-low"></b><b class="d-medium"></b><b class="d-high"></b><b class="d-working"></b></div></div><strong>Colour came last</strong><span class="pr">So it couldn’t hide weak layout or hierarchy.</span></li>
               <li><div class="mv mv-grid" aria-hidden="true"><span class="mv-target"><span class="mv-btn"><svg class="ic"><use href="#i-fingerprint"/></svg>Approve</span><i class="mv-dim">44 pt</i></span></div><strong>8-point grid, 44 pt targets</strong><span class="pr">16px side margins keep spacing consistent, and every tap lands.</span></li>
               <li><div class="mv mv-glass" aria-hidden="true"><div class="mv-behind"><i></i><i></i><i></i><i></i><i></i></div><div class="mv-bar"><span></span><span></span><span class="mv-plus">+</span><span></span></div></div><strong>Glass only on bars and buttons</strong><span class="pr">Never as decoration, so content behind turns to haze instead of fighting the labels.</span></li>
-              <li><div class="mv mv-ramp" aria-hidden="true"><span class="r28">Aa<i>28</i></span><span class="r22">Aa<i>22</i></span><span class="r17">Aa<i>17</i></span><span class="r13">Aa<i>13</i></span><span class="r10">Aa<i>10</i></span></div><strong>Apple’s type ramp</strong><span class="pr">Nothing below 12px, so text stays legible and the app feels native.</span></li>
             </ul>
           </div>
         </div>
       </section>
 
-      <!-- 11 · Design -->
-      <section class="section" id="design" data-name="11 · Design" aria-labelledby="design-title">
+      <!-- 9 · Design -->
+      <section class="section" id="design" data-name="09 · Design" aria-labelledby="design-title">
         <div class="wrap">
           <div class="section-body">
-            <h2 class="label sec-label" id="design-title"><span class="sec-num">11</span><span class="sec-name">Design</span></h2>
+            <h2 class="label sec-label" id="design-title"><span class="sec-num">09</span><span class="sec-name">Design</span></h2>
             <div class="design-visual visual reveal" data-visual>
               <ol class="gallery ba-row" tabindex="0" aria-label="Before and after, scroll sideways for more">
                 <li><figure><div class="phone phone-sm"><img data-shot="design-before" data-sizes="220px" alt="The first full design: a light Home titled [App name] with a black Waiting tile, a request card with Deny and Approve, and a question card with numbered options."></div><figcaption>Before: first design</figcaption></figure></li>
                 <li class="ba-arrow" aria-hidden="true"><svg viewBox="0 0 48 24"><path d="M4 12h36"/><path d="M35 7l5 5-5 5"/></svg></li>
-                <li><figure><div class="phone phone-sm"><img data-shot="rejected-grey" data-sizes="220px" alt="The design on a grey background, which was rejected."></div><figcaption><s>Grey background</s> <span class="tag">Rejected</span></figcaption></figure></li>
+                <li><figure><div class="phone phone-sm"><img data-shot="rejected-grey" data-sizes="220px" alt="The design on a grey background, which was rejected."></div><figcaption><s>Grey background</s> <span class="tag">Rejected</span><span class="cap-why">It made the app look unfinished.</span></figcaption></figure></li>
                 <li class="ba-arrow" aria-hidden="true"><svg viewBox="0 0 48 24"><path d="M4 12h36"/><path d="M35 7l5 5-5 5"/></svg></li>
-                <li><figure><div class="phone phone-sm"><img data-shot="final-home" data-sizes="220px" alt="The final dark Home: Needs you first, Approve all for 3 low-risk requests, and a Claude Code card to delete the old build folder."></div><figcaption><strong>After: final</strong></figcaption></figure></li>
+                <li><figure><div class="phone phone-sm"><img data-shot="final-home" data-sizes="220px" alt="The final dark Home: Needs you first, Approve all for 3 low-risk requests, and a Claude Code card to delete the old build folder."></div><figcaption><strong>After: final</strong>Black and white, so colour is free to mean risk.</figcaption></figure></li>
               </ol>
               <ul class="logos">
                 <li><span class="logo-tile logo-plain"><svg class="logo-mark"><use href="#i-mark"/></svg></span>In-app mark</li>
@@ -628,31 +589,27 @@
                 <li><span class="logo-tile logo-light"><svg class="logo-mark"><use href="#i-mark"/></svg></span>App icon (light tile)</li>
                 <li><span class="logo-tile logo-plain logo-lockup"><svg class="logo-mark"><use href="#i-mark"/></svg>Nudge</span>Lockup</li>
               </ul>
+              <p class="vwhy">Rings opening outward: a signal reaching you.</p>
             </div>
             <div class="lead reveal">
               <p class="headline">Better by removing things</p>
               <p class="why">The first full design got a hard review. Most changes removed things, because every extra element competes with the one decision on screen.</p>
             </div>
-            <ul class="points points-v stagger">
-              <li><div class="mv mv-order" aria-hidden="true"><span class="on">Needs you<b>4</b></span><span>Working<b>1</b></span><span>Completed<b>2</b></span></div><strong>Needs you, first</strong><span class="pr">Home keeps Needs you → Working → Completed, because what needs you must always come first.</span></li>
-              <li><div class="mv mv-tabs" aria-hidden="true"><span class="mv-gear"><i></i><i></i></span><div class="mv-tabbar"><span></span><span></span><span class="mv-plus">+</span><span></span></div></div><strong>New task in the centre</strong><span class="pr">Settings moved to the top-right and New task to the centre of the tab bar, where the most-used action belongs.</span></li>
-              <li><div class="mv mv-clock" aria-hidden="true"><span class="mv-ring"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="16"/><circle class="arc" cx="20" cy="20" r="16"/></svg><em>8:42</em></span><svg class="arr-lg" viewBox="0 0 48 24"><path d="M4 12h36"/><path d="M35 7l5 5-5 5"/></svg><span class="mv-ago">3 min ago</span></div><strong>No countdowns</strong><span class="pr">A ticking clock pushes people to approve without reading. Requests show “x min ago” and “Goes back to your computer after 10 min” instead.</span></li>
-              <li><div class="mv mv-friction" aria-hidden="true"><span class="row"><span class="chip chip-low"><svg class="ic"><use href="#i-low"/></svg>Low</span><span class="mv-btn"><svg class="ic"><use href="#i-fingerprint"/></svg>Approve</span></span><span class="row"><span class="chip chip-high"><svg class="ic"><use href="#i-high"/></svg>High</span><span class="mv-btn mv-hold"><i class="fill"></i><span>Hold to approve</span></span></span></div><strong>Friction matches risk</strong><span class="pr">Low and medium: Approve, then Face ID or fingerprint. High: Review, then Hold to approve, because a dangerous command deserves a deliberate action.</span></li>
-              <li><div class="mv mv-alert" aria-hidden="true"><span class="mv-banner"><svg class="ic"><use href="#i-high"/></svg>Computer offline</span></div><strong>Colour on the icon only</strong><span class="pr">Alerts never colour the text, so warnings stay readable and the screen stays calm.</span></li>
-              <li><div class="mv mv-summary" aria-hidden="true"><span><b>4</b><svg class="ic"><use href="#i-hourglass"/></svg>Waiting</span><span><b>1</b><svg class="ic"><use href="#i-working"/></svg>Working</span><span><b>2</b><svg class="ic"><use href="#i-check"/></svg>Completed</span></div><strong>Black and white summaries</strong><span class="pr">Summary boxes use icons, because colour is reserved for risk.</span></li>
-              <li><div class="mv mv-bg" aria-hidden="true"><span class="sw-grey"><i><svg class="ic"><use href="#i-x"/></svg></i></span><span class="sw-dark"><i><svg class="ic"><use href="#i-check"/></svg></i></span></div><strong>No grey background</strong><span class="pr">It made the whole app look unfinished.</span></li>
-              <li><div class="mv mv-name" aria-hidden="true"><span class="mv-pulse"></span><span class="mv-pulse p2"></span><svg class="mv-mark"><use href="#i-mark"/></svg></div><strong>Named Nudge</strong><span class="pr">A logo of rings opening outward, a signal reaching you. Blue was dropped for black and white, which leaves colour free to mean risk.</span></li>
-              <li><div class="mv mv-modes" aria-hidden="true"><span class="half dark"><i></i><i class="w60"></i><b></b></span><span class="half light"><i></i><i class="w60"></i><b></b></span></div><strong>Dark first, light too</strong><span class="pr">Dark is the version I refined furthest in Figma. Every component exists in both modes, so either stays consistent.</span></li>
+            <ul class="points points-v points-4 stagger">
+              <li><div class="mv mv-tabs" aria-hidden="true"><span class="mv-gear"><i></i><i></i></span><div class="mv-tabbar"><span></span><span></span><span class="mv-plus">+</span><span></span></div></div><strong>New task in the centre</strong><span class="pr">The most-used action belongs in the middle of the tab bar, so Settings moved to the top-right.</span></li>
+              <li><div class="mv mv-clock" aria-hidden="true"><span class="mv-ring"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="16"/><circle class="arc" cx="20" cy="20" r="16"/></svg><em>8:42</em></span><svg class="arr-lg" viewBox="0 0 48 24"><path d="M4 12h36"/><path d="M35 7l5 5-5 5"/></svg><span class="mv-ago">3 min ago</span></div><strong>No countdowns</strong><span class="pr">A ticking clock pushes people to approve without reading, the exact problem Nudge exists to fix.</span></li>
+              <li><div class="mv mv-friction" aria-hidden="true"><span class="row"><span class="chip chip-low"><svg class="ic"><use href="#i-low"/></svg>Low</span><span class="mv-btn"><svg class="ic"><use href="#i-fingerprint"/></svg>Approve</span></span><span class="row"><span class="chip chip-high"><svg class="ic"><use href="#i-high"/></svg>High</span><span class="mv-btn mv-hold"><i class="fill"></i><span>Hold to approve</span></span></span></div><strong>Friction matches risk</strong><span class="pr">A dangerous command deserves a deliberate hold, and a safe one shouldn’t slow you down.</span></li>
+              <li><div class="mv mv-name" aria-hidden="true"><span class="mv-pulse"></span><span class="mv-pulse p2"></span><svg class="mv-mark"><use href="#i-mark"/></svg></div><strong>Named Nudge</strong><span class="pr">Blue was tried and dropped for black and white, so colour stays free to mean risk.</span></li>
             </ul>
           </div>
         </div>
       </section>
 
-      <!-- 12 · Prototype -->
-      <section class="section" id="prototype" data-name="12 · Prototype" aria-labelledby="prototype-title">
+      <!-- 10 · Prototype -->
+      <section class="section" id="prototype" data-name="10 · Prototype" aria-labelledby="prototype-title">
         <div class="wrap">
           <div class="section-body">
-            <h2 class="label sec-label" id="prototype-title"><span class="sec-num">12</span><span class="sec-name">Prototype</span></h2>
+            <h2 class="label sec-label" id="prototype-title"><span class="sec-num">10</span><span class="sec-name">Prototype</span></h2>
             <div class="proto visual reveal" data-visual>
               <div class="proto-device" data-proto data-src="./app/">
                 <img data-shot="final-home" data-sizes="345px" alt="The live prototype’s Home screen.">
@@ -668,9 +625,9 @@
                 <a class="btn btn-primary" href="./app/" target="_blank" rel="noopener">Open the prototype<span class="sr"> (opens in a new tab)</span></a>
                 <p class="caption proto-url">adnnankhan.github.io/Nudge/app</p>
                 <ul class="proto-facts">
-                  <li><span class="tile-ic"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg></span><span><b>Anywhere, installable</b>Phone, laptop or desktop, and it installs to the home screen.</span></li>
-                  <li><span class="tile-ic"><svg class="ic" aria-hidden="true"><use href="#i-fingerprint"/></svg></span><span><b>Real interactions</b>Hold to approve, Face ID, typing, voice and requests arriving on their own.</span></li>
-                  <li><span class="tile-ic"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><span><b>Built against the designs</b>Made in Claude Code from detailed specs, tested in short rounds.</span></li>
+                  <li><span class="tile-ic"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg></span><span><b>Anywhere, installable</b>Works on any device and installs, so anyone can try it from one link.</span></li>
+                  <li><span class="tile-ic"><svg class="ic" aria-hidden="true"><use href="#i-fingerprint"/></svg></span><span><b>Real interactions</b>A safety pattern like hold to approve can only be judged by doing it.</span></li>
+                  <li><span class="tile-ic"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><span><b>Built against the designs</b>Made in Claude Code and tested in short rounds, so it doesn’t drift from the design.</span></li>
                 </ul>
               </div>
             </div>
@@ -678,13 +635,13 @@
         </div>
       </section>
 
-      <!-- 13 · Feedback and iteration -->
-      <section class="section" id="feedback" data-name="13 · Feedback and iteration" aria-labelledby="feedback-title">
+      <!-- 11 · Feedback and iteration -->
+      <section class="section" id="feedback" data-name="11 · Feedback and iteration" aria-labelledby="feedback-title">
         <div class="wrap">
           <div class="section-body">
-            <h2 class="label sec-label" id="feedback-title"><span class="sec-num">13</span><span class="sec-name">Feedback and iteration</span></h2>
+            <h2 class="label sec-label" id="feedback-title"><span class="sec-num">11</span><span class="sec-name">Feedback and iteration</span></h2>
             <ol class="gallery ba-row fb-row visual reveal" data-visual tabindex="0" aria-label="Before and after feedback, scroll sideways for more">
-              <li><figure><div class="phone phone-sm"><img data-shot="before-newtask-dark" data-sizes="220px" alt="New task before feedback: a form with Computer, Agent, Project folder, Instruction and Safety fields and a Start button."></div><figcaption>Before: New task form</figcaption></figure></li>
+              <li><figure><div class="phone phone-sm"><img data-shot="before-newtask-dark" data-sizes="220px" alt="New task before feedback: a form with Computer, Agent, Project folder, Instruction and Safety fields and a Start button."></div><figcaption>Before: New task form<span class="cap-why">Filling it in felt complicated.</span></figcaption></figure></li>
               <li class="ba-arrow" aria-hidden="true"><svg viewBox="0 0 48 24"><path d="M4 12h36"/><path d="M35 7l5 5-5 5"/></svg></li>
               <li><figure><div class="phone phone-sm"><img data-shot="final-newtask" data-sizes="220px" alt="New task after feedback: Who should do it? with Claude Code, Codex and Cursor tiles, then recent tasks."></div><figcaption><strong>After: pick an agent</strong></figcaption></figure></li>
               <li><figure><div class="phone phone-sm"><img data-shot="final-newchat" data-sizes="220px" alt="Then a normal chat: What should Claude Code do?, the last used project shown as one line, suggestions and the message box."></div><figcaption>Then a normal chat</figcaption></figure></li>
@@ -702,17 +659,17 @@
             <div class="fb-groups stagger">
               <section class="fb-theme" aria-labelledby="fb-t1">
                 <div class="fb-said"><span class="vtag rej">Feedback</span><h3 id="fb-t1">A chat-based way to work was missing</h3></div>
-                <div class="fb-pair"><div class="mv fb-v v-three" aria-hidden="true"><span>Home card</span><span>New task</span><span>Tasks tab</span><i class="down"><svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></i><b>Chat</b></div><div><strong>Chat in three places only</strong><span class="pr">A Home card opens its chat, New task opens a chat after you pick an agent, and Tasks lists every task. Home stays the approval hub.</span></div></div>
-                <div class="fb-pair"><div class="mv fb-v v-chat" aria-hidden="true"><span class="me">Clean up the build</span><span class="agent">On it. I’ll update the login page first.</span><span class="tool">Read 5 files, edited 3 ›</span></div><div><strong>Patterns people already know</strong><span class="pr">Like Claude and ChatGPT (Jakob’s Law): your messages on the right, the agent’s as plain text, tool activity as one collapsible line.</span></div></div>
+                <div class="fb-pair"><div class="mv fb-v v-three" aria-hidden="true"><span>Home card</span><span>New task</span><span>Tasks tab</span><i class="down"><svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></i><b>Chat</b></div><div><strong>Chat in three places only</strong><span class="pr">Only a Home card, New task and Tasks open a chat, so Home stays the approval hub.</span></div></div>
+                <div class="fb-pair"><div class="mv fb-v v-chat" aria-hidden="true"><span class="me">Clean up the build</span><span class="agent">On it. I’ll update the login page first.</span><span class="tool">Read 5 files, edited 3 ›</span></div><div><strong>Patterns people already know</strong><span class="pr">Jakob’s Law: people prefer what they already know, so it follows Claude and ChatGPT.</span></div></div>
               </section>
               <section class="fb-theme" aria-labelledby="fb-t2">
                 <div class="fb-said"><span class="vtag rej">Feedback</span><h3 id="fb-t2">Adding a new task felt complicated</h3></div>
-                <div class="fb-pair"><div class="mv fb-v v-form" aria-hidden="true"><div class="old"><i></i><i></i><i></i><i></i></div><i class="go"><svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></i><span class="one">my-app · Windows PC</span></div><div><strong>New task lost its form</strong><span class="pr">Filling fields was the friction people described. Your last project and computer are used automatically, shown as one line you can tap to change.</span></div></div>
-                <div class="fb-pair"><div class="mv fb-v v-ask" aria-hidden="true"><span class="on"><svg class="ic" aria-hidden="true"><use href="#i-low"/></svg>Ask every action</span><span>Only before commands</span><span>Just when it’s done</span></div><div><strong>“Ask me”, not everything</strong><span class="pr">The agent comes to you only when you want it to: before every action, only before commands, or just when it’s done.</span></div></div>
+                <div class="fb-pair"><div class="mv fb-v v-form" aria-hidden="true"><div class="old"><i></i><i></i><i></i><i></i></div><i class="go"><svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></i><span class="one">my-app · Windows PC</span></div><div><strong>New task lost its form</strong><span class="pr">Filling fields was the friction people described, so your last project and computer fill in for you.</span></div></div>
+                <div class="fb-pair"><div class="mv fb-v v-ask" aria-hidden="true"><span class="on"><svg class="ic" aria-hidden="true"><use href="#i-low"/></svg>Ask every action</span><span>Only before commands</span><span>Just when it’s done</span></div><div><strong>“Ask me”, not everything</strong><span class="pr">You choose when the agent asks, so it only comes to you when you want.</span></div></div>
               </section>
               <section class="fb-strip" aria-labelledby="fb-t3">
-                <div><h3 id="fb-t3">Nothing asks twice</h3><p>I walked the flows as a frustrated user and removed every repeated question, because each one is a moment someone gives up.</p></div>
-                <ul><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>New task remembers your choices</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Cards don’t repeat who and where</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Voice drops into the message box</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>An open app shows one banner</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Home keeps your place</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Low-risk requests approved together</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>One check covers low and medium for 5 min</li></ul>
+                <div><h3 id="fb-t3">Nothing asks twice</h3><p>Every repeated question is a moment someone gives up, so I removed them.</p></div>
+                <ul><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>New task remembers your choices</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>An open app shows one banner</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Home keeps your place</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>One check covers low and medium for 5 min</li></ul>
               </section>
             </div>
           </div>
@@ -724,7 +681,6 @@
           <div class="closing-body reveal">
             <span class="closing-mark" aria-hidden="true"><svg class="mark"><use href="#i-mark"/></svg></span>
             <h2 class="closing-title" id="thanks-title">Thanks for reading</h2>
-            <p class="closing-text">Nudge makes sure people never miss what their coding agents need, and can answer correctly and safely from wherever they are.</p>
             <div class="actions closing-actions">
               <a class="btn btn-primary" href="./app/" target="_blank" rel="noopener">Open the prototype<span class="sr"> (opens in a new tab)</span></a>
               <a class="btn btn-secondary" href="mailto:adnanasifkhan24@gmail.com"><svg class="ic"><use href="#i-mail"/></svg>Say hello</a>

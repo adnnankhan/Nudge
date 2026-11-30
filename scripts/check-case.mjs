@@ -26,7 +26,15 @@ const TITLE_WORDS = ['checks', 'constraints', 'heard', 'failures', 'explained', 
   // text drawn from real app screens in the small visuals (8:42 timer, chat lines, Windows PC)
   '42', "i'll", 'update', 'edited', 'pc', '14', 'principle',
   // Adnan's 2026-11-08 text: who he talked to, who tested it
-  'reddit', 'calls', 'friends', 'developers']
+  'reddit', 'calls', 'friends', 'developers',
+  // 2026-11-29 text pass: shorter rewordings of reasons already in content.md
+  'approves', 'solved', 'installing', 'hunts', 'middle', 'carry', 'meaning', 'refinement', 'drift', 'prefer',
+  // Why lines on visuals (2026-11-29)
+  'rest', 'sketch', 'area', 'seen', 'branch', 'direction',
+  // the summary under the reel (2026-11-30)
+  'usually', 'stepped',
+  // problem statement rewrite (2026-11-30): rewordings of content.md's stall / connection lost / approve without reading
+  'hand', 'stalls', 'cuts', 'unread', 'knows']
 const norm = (s) => s.toLowerCase().replace(/[’‘]/g, "'").replace(/[“”]/g, '"')
 const words = (s) => norm(s).match(/[a-z0-9]+(?:'[a-z]+)?/g) ?? []
 const DOCS = ['content.md', 'visuals.md', 'style.md', 'quotes.json']
@@ -45,7 +53,11 @@ async function open(width, height, opts = {}) {
   const errors = []
   page.on('console', (m) => m.type() === 'error' && errors.push(m.text()))
   page.on('pageerror', (e) => errors.push(String(e)))
-  page.on('requestfailed', (r) => errors.push(`request failed: ${r.url()}`))
+  // A video stream the browser cancels (it switches to a range request, or the page closes) isn't an error.
+  page.on('requestfailed', (r) => {
+    if (/.(webm|mp4)$/.test(r.url()) && /ABORTED/.test(r.failure()?.errorText ?? '')) return
+    errors.push(`request failed: ${r.url()} ${r.failure()?.errorText ?? ''}`)
+  })
   await page.addInitScript(() => {
     window.__cls = 0
     new PerformanceObserver((list) => {
@@ -65,7 +77,16 @@ async function scrollThrough(page) {
     await page.waitForTimeout(60)
   }
   // Not networkidle: the embedded prototype keeps its own connections open.
-  await page.waitForFunction(() => [...document.images].filter((i) => i.offsetParent && i.getBoundingClientRect().left < innerWidth).every((i) => i.complete), null, { timeout: 15000 })
+  // Only images that can show: inside the window, and inside their scroller's visible box (lazy images
+  // further along a carousel load when it scrolls, not before).
+  await page.waitForFunction(() => [...document.images].filter((i) => {
+    if (!i.offsetParent) return false
+    const r = i.getBoundingClientRect()
+    if (r.left >= innerWidth) return false
+    const sc = i.closest('.car-track, .gallery, .shots, .sketches')
+    if (sc) { const b = sc.getBoundingClientRect(); if (r.left >= b.right || r.right <= b.left) return false }
+    return true
+  }).every((i) => i.complete), null, { timeout: 15000 })
   await page.waitForTimeout(400)
   await page.evaluate(() => window.scrollTo(0, 0))
 }

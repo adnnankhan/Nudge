@@ -159,7 +159,23 @@
       836
     ]
   },
+  "wf-agents": {
+    "width": 780,
+    "height": 1688,
+    "widths": [
+      390,
+      780
+    ]
+  },
   "wf-approval": {
+    "width": 780,
+    "height": 1688,
+    "widths": [
+      390,
+      780
+    ]
+  },
+  "wf-cursor": {
     "width": 780,
     "height": 1688,
     "widths": [
@@ -175,7 +191,87 @@
       1120
     ]
   },
+  "wf-highrisk": {
+    "width": 780,
+    "height": 1688,
+    "widths": [
+      390,
+      780
+    ]
+  },
   "wf-home": {
+    "width": 780,
+    "height": 1688,
+    "widths": [
+      390,
+      780
+    ]
+  },
+  "wf-lock": {
+    "width": 780,
+    "height": 1688,
+    "widths": [
+      390,
+      780
+    ]
+  },
+  "wf-newtask": {
+    "width": 780,
+    "height": 1688,
+    "widths": [
+      390,
+      780
+    ]
+  },
+  "wf-question": {
+    "width": 780,
+    "height": 1688,
+    "widths": [
+      390,
+      780
+    ]
+  },
+  "wf-queue": {
+    "width": 780,
+    "height": 1688,
+    "widths": [
+      390,
+      780
+    ]
+  },
+  "wf-session": {
+    "width": 780,
+    "height": 1688,
+    "widths": [
+      390,
+      780
+    ]
+  },
+  "wf-setup": {
+    "width": 780,
+    "height": 1688,
+    "widths": [
+      390,
+      780
+    ]
+  },
+  "wf-signin": {
+    "width": 780,
+    "height": 1688,
+    "widths": [
+      390,
+      780
+    ]
+  },
+  "wf-stop": {
+    "width": 780,
+    "height": 1688,
+    "widths": [
+      390,
+      780
+    ]
+  },
+  "wf-voice": {
     "width": 780,
     "height": 1688,
     "widths": [

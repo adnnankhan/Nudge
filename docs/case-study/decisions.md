@@ -86,3 +86,13 @@ Small decisions I made myself (logged so they can be reversed). Bigger ones were
 53. **What people told me:** added "Some over chat, some on calls, some on Reddit, and a few were friends." under the 14 people title.
 54. **Feedback title:** "Tested with 2 developers who use agents every day, then I walked every flow myself." (line under it kept). content.md updated to match both.
 55. **Agent table:** every cell now says Yes or No next to its icon, so it doesn't rely on the icon alone; the icons are decorative to screen readers. The only style change: icon and word share a line and are vertically centred (Adnan approved).
+
+## Feedback pass (2026-11-29 → 30): less text, more reasons, type scale, film
+
+56. **Text:** prose cut from 1,534 to about 1,100 words; each section keeps its 3–4 strongest decisions, and every point and visual carries its reason (sourced from content.md; the concept sketches line is mine). The orange "Why" chips were removed again on Adnan's request; reasons stay as plain captions.
+57. **Type scale** (`case-study/src/type.css`): one size per role. Section title 40, subsection 28, group title 21, item title 18, lead 18, body 16, small 14, meta 13 (phones 28/23/19/17/17). Section spacing 128 → 96px.
+58. **Top section** (`case-study/src/hero.css`), as in the Replix case study: centred title, then a film of the final screens (`motion/scene.html`, rendered by `motion/render.mjs`; web versions in `case-study/public/reel/`, 31 s, starting on Home, 12% faster than the full 39 s film). Key screens section removed; the film does that job. Sections renumbered 01–11.
+59. **Problem statement:** a three-step "when it happens" strip, then four problems each with what it costs; "How might we" kept.
+60. **Research:** order is now is the problem real → what people told me (14) → can it be built.
+61. **Concept sketches** sit on one dotted sketch board. **Wireframes:** a 14-screen carousel with previous/next buttons (screens captured from D:/Design/Nudge/nudge-wireframes.html by `scripts/case-wireframes.mjs`), plus the annotated Home.
+62. **Moodboard** kept exactly as it was live (Adnan preferred it).

@@ -66,3 +66,64 @@ if (device && matchMedia('(min-width: 900px)').matches) {
   )
   load.observe(device)
 }
+
+// The reel at the top (same behaviour as the Replix case study): plays while on screen and the tab is
+// visible, pauses otherwise, with a pause / play button. With reduced motion it waits for a press. The
+// poster stays underneath until the video is really playing.
+const reelFig = document.querySelector('[data-reel]')
+if (reelFig) {
+  const video = reelFig.querySelector('video')
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches
+  const PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg>'
+  const PAUSE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h3.5v16H7zM13.5 4H17v16h-3.5z" fill="currentColor"/></svg>'
+  let userPaused = reduced
+  let inView = false
+  const btn = document.createElement('button')
+  btn.type = 'button'
+  btn.className = 'clip-toggle'
+  reelFig.append(btn)
+  const label = () => {
+    const playing = !video.paused
+    btn.innerHTML = playing ? PAUSE : PLAY
+    btn.setAttribute('aria-label', playing ? 'Pause the film' : 'Play the film')
+  }
+  label()
+  const start = () => {
+    if (video.preload !== 'auto') { video.preload = 'auto'; video.load() }
+    video.play()?.catch(label)
+  }
+  const sync = () => {
+    if (inView && !userPaused && !document.hidden) start()
+    else if (!video.paused) video.pause()
+  }
+  video.addEventListener('playing', () => { reelFig.classList.add('playing'); label() })
+  video.addEventListener('pause', label)
+  btn.addEventListener('click', () => {
+    userPaused = !video.paused
+    if (userPaused) video.pause()
+    else start()
+  })
+  document.addEventListener('visibilitychange', sync)
+  // Start after load, so the video never competes with the first paint.
+  addEventListener('load', () => {
+    new IntersectionObserver((entries) => { inView = entries[0].isIntersecting; sync() }, { threshold: 0.25 }).observe(reelFig)
+  })
+}
+
+// Wireframe carousel: previous / next move by about one screenful; the buttons dim at the ends.
+document.querySelectorAll('[data-carousel]').forEach((car) => {
+  const track = car.querySelector('.car-track')
+  const prev = car.querySelector('.car-prev')
+  const next = car.querySelector('.car-next')
+  const step = () => Math.max(track.clientWidth * 0.8, 240)
+  const update = () => {
+    prev.disabled = track.scrollLeft <= 2
+    next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2
+  }
+  prev.addEventListener('click', () => track.scrollBy({ left: -step() }))
+  next.addEventListener('click', () => track.scrollBy({ left: step() }))
+  track.addEventListener('scroll', update, { passive: true })
+  addEventListener('resize', update)
+  addEventListener('load', () => { track.scrollLeft = 0; update() })
+  update()
+})
